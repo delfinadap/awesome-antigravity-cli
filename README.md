@@ -28,6 +28,7 @@ Antigravity CLI shares the same agent harness as Antigravity 2.0 and supports Ag
 - [antigravity-skills](https://github.com/rmyndharis/antigravity-skills) - A curated collection of Agent Skills for Google Antigravity.
 - [Sample Antigravity Skills](https://github.com/rominirani/antigravity-skills) - Sample skills from Google Cloud DevRel, from git workflows to release notes.
 - [Agent Skills Registry](https://github.com/tech-leads-club/agent-skills) - Secure, validated skill registry for professional AI coding agents, with Antigravity support.
+- [Kling AI Agent Skills](https://github.com/klingai-tech/skills) - Official Kling AI visual prompt planning, multi-shot storyboard, and hosted OAuth 2.1 MCP (`https://kling.ai/mcp/plugin`) skills available in the Antigravity Partner Marketplace and `agy` CLI.
 - [agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) - Installable library of 1,900+ agentic skills with an installer CLI, supporting Antigravity.
 
 ## Google-Built Skills & Extensions
