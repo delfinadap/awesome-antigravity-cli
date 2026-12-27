@@ -53,3 +53,4 @@ Antigravity CLI shares the same agent harness as Antigravity 2.0 and supports Ag
 ## Utilities
 
 - [antigravity-cli-statusline](https://github.com/AndyAWD/antigravity-cli-statusline) - Cross-platform statusline skill showing API quota, token usage, Git branch, and system resources.
+- [antigravity-cli-rules](https://github.com/ngdtin979/antigravity-cli-rules) - Global governance rules, 14 engineering and research skills, 4-event safety hooks, and a zero-dependency `x86_64` NASM 9-tool MCP accelerator (RTK output compression, BM25 context search, and PageRank code graph) across Linux, macOS, and Windows.
